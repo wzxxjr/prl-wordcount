@@ -1,0 +1,35 @@
+[project]
+name = "prl-wordcount"
+version = "1.0.0"
+description = "APS-compliant word count analyzer for Physical Review Letters LaTeX manuscripts"
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+requires-python = ">=3.8"
+authors = [
+    {name = "Xingju Wang"},
+    {name = "Lilun Zhang", email = "zhanglilun@nudt.edu.cn"},
+]
+keywords = ["latex", "tex", "word-count", "prl", "physical-review", "aps", "manuscript"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Text Processing :: Markup :: LaTeX",
+]
+
+[project.scripts]
+prl-wordcount = "prl_wordcount:main"
+
+[project.urls]
+Homepage = "https://github.com/USER/prl-wordcount"
+Repository = "https://github.com/USER/prl-wordcount"
+Issues = "https://github.com/USER/prl-wordcount/issues"

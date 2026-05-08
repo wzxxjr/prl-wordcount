@@ -1,0 +1,82 @@
+\documentclass[aps,prl,reprint]{revtex4-2}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+
+\begin{document}
+
+\title{Sample Paper for PRL Word Count Testing}
+\author{Author One}
+\author{Author Two}
+\affiliation{Department of Physics, University of Example}
+
+\begin{abstract}
+This is a minimal sample document for testing the PRL word count analyzer.
+The abstract text is excluded from the PRL word count.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+
+This is the introduction. It contains body text that will be counted toward the PRL word limit.
+The quick brown fox jumps over the lazy dog. Pack my box with five dozen liquor jugs.
+How vexingly quick daft zebras jump. The five boxing wizards jump quickly.
+
+\begin{equation}
+    E = mc^2.
+    \label{eq:einstein}
+\end{equation}
+
+This is more text following the first equation. Sphinx of black quartz, judge my vow.
+Waltz, bad nymph, for quick jigs vex. Glib jocks quiz nymph to vex dwarf.
+
+\section{Results and Discussion}
+\label{sec:results}
+
+Here we present the results. Five quacking zephyrs jolt my wax bed.
+The jay, pig, fox, zebra, and my wolves quack. Blowzy red vixens fight for a quick jump.
+
+\begin{equation}
+\begin{aligned}
+    a &= b + c, \\
+    d &= e - f, \\
+    g &= h \times i.
+\end{aligned}
+    \label{eq:aligned}
+\end{equation}
+
+Jaded zombies acted quaintly but kept driving their oxen forward.
+A mad boxer shot a quick, gloved jab to the jaw of his dizzy opponent.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.8\columnwidth]{example_figure.png}
+    \caption{An example figure caption that will be counted as text words.}
+    \label{fig:example}
+\end{figure}
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.9\textwidth]{example_wide.png}
+    \caption{A wide two-column figure spanning the full page width.}
+    \label{fig:wide}
+\end{figure*}
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+In conclusion, this sample document demonstrates the basic structure needed to test
+the PRL word count analyzer. The analyzer correctly excludes the abstract, title,
+and references while counting body text, equations, and figure captions.
+
+\begin{acknowledgments}
+The authors thank the open-source community.
+\end{acknowledgments}
+
+\begin{thebibliography}{9}
+\bibitem{einstein} A. Einstein, Ann. Phys. \textbf{18}, 639 (1905).
+\bibitem{feynman} R. P. Feynman, \textit{The Feynman Lectures on Physics} (1963).
+\end{thebibliography}
+
+\end{document}
